@@ -5,6 +5,8 @@
  */
 package memoryalocation;
 
+import java.util.ArrayList;
+
 /**
  *
  * @author Fares Mohamed
@@ -13,13 +15,14 @@ public class MemoryAlocation {
  
 
     public static void main(String[] args) {
-        MemoryAllocator mem = new MemoryAllocator(
+        MemoryAllocator memoery = new MemoryAllocator(
                 new int[]{50, 150, 100, 200,100}
         );
 
-        mem.printMemory();
-//   mem.firstFit(10,100,120,20,40,140,180,80); 
-     mem.bestFit(10,100,120,20,40,140,180,80); 
+     memoery.printMemory();
+     memoery.bestFit(10,100,120,20,40,140,180,80); 
 
+     
     }
+    
 }
