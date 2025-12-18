@@ -18,7 +18,7 @@ public class MemoryAlocation {
         MemoryAllocator memoery = new MemoryAllocator(
                 new int[]{50, 150, 100, 200,100}
         );
-
+  
      memoery.printMemory();
      memoery.bestFit(10,100,120,20,40,140,180,80); 
 
